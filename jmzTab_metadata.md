@@ -14,7 +14,7 @@ The metadata section can provide additional information about the dataset(s) rep
   * "ms\_run-location[1-n]" MUST  always be reported.
 
 # Create Metadata
-```
+```java
         MZTabDescription tabDescription = new MZTabDescription(MZTabDescription.Mode.Summary, MZTabDescription.Type.Identification);
         tabDescription.setId("PRIDE_1234");
         Metadata mtd = new Metadata(tabDescription);
