@@ -84,9 +84,13 @@ java -Xms2048m -jar mzTabCLI.jar -convert inFile=temp/PRIDE_Exp_Complete_Ac_1664
 
 ## Simple GUI
 There are some screenshots about how to use GUI (Click on a screenshot to see the full size version):
+
+[[images/jmztab-validate-full.png]]
+[[images/jmztab-convert-full.png]]
+
 <table>
 <tr>
-<td><a href='http://mztab.googlecode.com/svn/wiki/images/jmztab-validate-full.png'><img src='http://mztab.googlecode.com/svn/wiki/images/jmztab-validate-small.png' /></a></td>
-<td><a href='http://mztab.googlecode.com/svn/wiki/images/jmztab-convert-full.png'><img src='http://mztab.googlecode.com/svn/wiki/images/jmztab-convert-small.png' /></a></td>
+<td><a href='images/jmztab-validate-full.png'><img src='images/jmztab-validate-small.png' /></a></td>
+<td><a href='images/jmztab-convert-full.png'><img src='images/jmztab-convert-small.png' /></a></td>
 </tr>
 </table>
