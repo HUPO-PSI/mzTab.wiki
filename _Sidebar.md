@@ -1,2 +1,2 @@
-* [Welcome](wiki/Welcome)
-   * [jmztab](wiki/jmztab)
+* [Welcome](Welcome)
+   * [jmztab](jmztab)
