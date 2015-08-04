@@ -1,2 +1,2 @@
-[welcome](Welcome.md)* Welcome
-   * jmztab
+* [Welcome](../Welcome.md)
+   * [jmztab](../jmztab.md)
