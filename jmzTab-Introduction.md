@@ -1,9 +1,3 @@
-
-
-
----
-
-
 # jmzTab Core Model
 
 jmzTab can read, write and convert mzTab files. jmzTab is free, open-source software written in Java.
