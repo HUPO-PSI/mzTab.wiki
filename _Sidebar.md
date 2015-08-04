@@ -1,7 +1,7 @@
   * [Home](Home)
   * [Release Notes](ReleaseNotes)
   * [Examples](mzTab Examples)
-  * [jmzTab Tutorial](jmztab Tutorial)
+  * [jmzTab Introduction](jmztab)
     * [Create Metadata](jmztab Metadata)
     * [Create Header and Fill Data](jmztab Columns)
   * [Utilities](jmztab Utilities)
