@@ -1,9 +1,3 @@
-
-
-
----
-
-
 # Generate Column Header
 
 In jmzTab API, we use MZTabColumnFactory to generate column header line. Currently, there are four types of MZTabColumn. Stable columns defined in the factory directly, which have stable logical position in the table section. Besides, we also provide ms\_run optional columns, abundance optional columns, and user defined optional columns generate methods.
