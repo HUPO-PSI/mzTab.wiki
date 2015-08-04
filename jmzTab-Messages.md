@@ -1,8 +1,3 @@
-
-
-
----
-
 # Introduction
 
 These error messages are classified in two categories: 'Format Type' (reporting format problems) and 'Logical Type' (reporting errors related to the logical relationships among the different sections in a file).
