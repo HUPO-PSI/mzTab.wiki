@@ -6,4 +6,4 @@
     * [Create Header and Fill Data](jmzTab Columns)
   * [jmzTab Utilities](jmzTab Utilities)
     * [Warn/Error Messages](jmzTab Messages)
-  * [jmzTab JavaDoc](http://mztab.googlecode.com/svn/wiki/java-docs/index.html)
+  * [jmzTab JavaDoc](java-docs/index.html)

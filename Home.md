@@ -15,15 +15,15 @@ When you use jmzTab library, please cite the following publication:
 ## mzTab Format File
 
 mzTab is a tab-delimited text file format to report proteomics results. The **format specification version 1.0.0** can be found in the mzTab SVN:
-> [mzTab\_format\_specification.docx](http://mztab.googlecode.com/svn/specification_document/mzTab_format_specification.docx) <br />
-> [mzTab format specification.pdf](http://mztab.googlecode.com/svn/specification_document/mzTab_format_specification.pdf)
+> [mzTab\_format\_specification.docx](mztab/specification_document/mzTab_format_specification.docx) <br />
+> [mzTab format specification.pdf](mztab/specification_document/mzTab_format_specification.pdf)
 
 mzTab **example files** can also be found in the svn (see [Example files](ExampleFiles.md)).
 
-A quick introduction to the mzTab format is the **20 minute guide to mzTab** ([PDF](http://mztab.googlecode.com/svn/specification_document/20minute_guide_mzTab.pdf), [docx](http://mztab.googlecode.com/svn/specification_document/20minute_guide_mzTab.docx)).
+A quick introduction to the mzTab format is the **20 minute guide to mzTab** ([PDF](mztab/specification_document/20minute_guide_mzTab.pdf), [docx](mztab/specification_document/20minute_guide_mzTab.docx)).
 
 ## jmzTab API Tutorial
 
 The main principle behind the design of the jmzTab core model is to provide an independent light-weight architecture for simplifying the integration of the library in different proteomics/metabolomics software applications. Users can integrate the model into their applications, without the need any other third-party packages. Especially, when users want to recode the model by using other programming languages, and migrates jmzTab API into other heterogeneous system.
 
-We provide a [tutorial](jmzTab.md) document and a couple of demos to help you to create [metadata](jmzTab_metadata.md) and [fill data](jmzTab_column.md) by calling jmzTab API.
+We provide a [tutorial](jmzTab-Introduction.md) document and a couple of demos to help you to create [metadata](jmzTab-Metadata.md) and [fill data](jmzTab-Columns.md) by calling jmzTab API.

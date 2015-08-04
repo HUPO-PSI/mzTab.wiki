@@ -1,8 +1,3 @@
-
-
-
----
-
 # Introduction
 
 We create two interfaces, CLI (mzTabCLI) and Simple GUI (mzTabGUI), to simplify the usage of jmzTab APIs. Compared with GUI, command line provides more flexible way to batch process the mzTab files.
@@ -85,8 +80,8 @@ java -Xms2048m -jar mzTabCLI.jar -convert inFile=temp/PRIDE_Exp_Complete_Ac_1664
 ## Simple GUI
 There are some screenshots about how to use GUI (Click on a screenshot to see the full size version):
 
-[[images/jmztab-validate-full.png]]
-[[images/jmztab-convert-full.png]]
+![images/jmztab-validate-full.png](images/jmztab-validate-full.png)
+![images/jmztab-convert-full.png](images/jmztab-convert-full.png)
 
 <table>
 <tr>
