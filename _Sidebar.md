@@ -1,2 +1,2 @@
-* Welcome
+[welcome](Welcome.md)* Welcome
    * jmztab
