@@ -3,8 +3,7 @@
   * removes from the mzTabCLI the need to separate the input and output directory from the file
   * allow parsing the file with the columns in different order to the one define in the specification. Due to this new feature the defaults columns need to be added manually to the factory. Examples:
 
-```
-
+``` java
 MZTabColumnFactory prh = MZTabColumnFactory.getInstance(Section.Protein_Header);
 prh.addDefaultStableColumns();
 // add other optional columns
