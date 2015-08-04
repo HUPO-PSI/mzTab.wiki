@@ -1,9 +1,3 @@
-
-
-
----
-
-
 # Introduction
 
 The metadata section can provide additional information about the dataset(s) reported in the mzTab file. All fields in the metadata section are optional apart from five exceptions:
