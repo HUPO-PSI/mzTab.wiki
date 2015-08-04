@@ -1,4 +1,4 @@
-  * [Home](Welcome)
+  * [Home](Home)
   * [Release Notes](ReleaseNotes)
   * [Examples](Examples)
   * [jmzTab Tutorial](jmzTab)
