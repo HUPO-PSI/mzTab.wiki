@@ -8,7 +8,7 @@ The software allows easy and efficient processing of mzTab files, providing read
 
 ## mzTab Format File
 
-mzTab is a tab-delimited text file format to report proteomics results. The **format specification version 1.0.0** can be found in the mzTab SVN:
+mzTab is a tab-delimited text file format to report proteomics results. The **format specification version 1.0.0** can be found in the mzTab repository:
 > [mzTab\_format\_specification.docx](https://github.com/PSI-MS/mzTab/specification_document/mzTab_format_specification.docx) <br />
 > [mzTab format specification.pdf](https://github.com/PSI-MS/mzTab/specification_document/mzTab_format_specification.pdf)
 
