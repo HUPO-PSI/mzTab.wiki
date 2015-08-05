@@ -194,4 +194,5 @@ smh.addSearchEngineScoreOptionalColumn(PSMColumn.SEARCH_ENGINE_SCORE, 1, null);
   * NEW FEATURE: Added support for '"' encapsulated fields.
   * NEW FEATURE: Incorporated changes proposed by Julian Uszkoreit. Changed all toMzTab functions to use StringBuffer for better performance.
   * First stable version of the mztab-java API
+
 ---
