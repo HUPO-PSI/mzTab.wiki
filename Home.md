@@ -2,7 +2,7 @@ This Wiki holds information about the mzTab format as well as associated project
 
 ## Introduction
 
-mzTab is a standard format developed by the Proteomics Standards Initiative (PSI). mzTab is a flexible tab-delimited file that can capture identification and quantification results coming from mass spectrometry (MS)-based proteomics and metabolomics approaches. We here present an open-source Java Application Programming Interface (API) for mzTab called jmzTab.
+mzTab is a standard format developed by the Proteomics Standards Initiative (PSI). mzTab is a flexible tab-delimited file that can capture identification and quantification results coming from mass spectrometry (MS)-based proteomics and metabolomics approaches. We here present an open-source Java Application Programming Interface (API) for mzTab called **jmzTab**.
 
 The software allows easy and efficient processing of mzTab files, providing read and write capabilities, and is designed to be embedded in other software packages. The second key feature of the jmzTab model is its flexible framework to maintain the logical integrity between the metadata and the table-based sections in the files. As an example implementation, we also describe a Graphical User Interface (GUI)-based tool that can be used to validate and convert mzTab files from PRIDE XML and MzIdentML.
 
@@ -26,4 +26,4 @@ A quick introduction to the mzTab format is the **20 minute guide to mzTab** ([P
 
 The main principle behind the design of the jmzTab core model is to provide an independent light-weight architecture for simplifying the integration of the library in different proteomics/metabolomics software applications. Users can integrate the model into their applications, without the need any other third-party packages. Especially, when users want to recode the model by using other programming languages, and migrates jmzTab API into other heterogeneous system.
 
-We provide a [tutorial](jmzTab-Introduction.md) document and a couple of demos to help you to create [metadata](jmzTab-Metadata.md) and [fill data](jmzTab-Columns.md) by calling jmzTab API.
+We provide a [tutorial](jmzTab-Introduction.md) document and a couple of demos to help you to create [metadata](jmzTab-Metadata.md) and [fill data](jmzTab-Columns.md) by calling [**jmzTab**](https://github.com/PRIDE-Utilities/jmztab) API.
