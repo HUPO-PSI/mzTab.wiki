@@ -25,3 +25,5 @@ We provide a [tutorial](jmzTab-Introduction.md) document and a couple of demos t
 When you use jmzTab library, please cite the following publication:
 
   * **[Qing-Wei Xu et al., Proteomics 2014; Jun;14(11):1328-32](http://onlinelibrary.wiley.com/doi/10.1002/pmic.201300560/abstract). [PDF File](http://onlinelibrary.wiley.com/doi/10.1002/pmic.201300560/pdf).  [PubMed record](http://www.ncbi.nlm.nih.gov/pubmed/24659499).**
+
+![images/jmztab-uml.png](images/jmztab-uml.png)
