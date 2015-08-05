@@ -12,7 +12,7 @@ mzTab is a tab-delimited text file format to report proteomics results. The **fo
 > [mzTab\_format\_specification.docx](https://github.com/PSI-MS/mzTab/specification_document/mzTab_format_specification.docx) <br />
 > [mzTab format specification.pdf](https://github.com/PSI-MS/mzTab/specification_document/mzTab_format_specification.pdf)
 
-mzTab **example files** can also be found in the svn (see [Example files](ExampleFiles.md)).
+mzTab **example files** can also be found in the repository (see [Example files](ExampleFiles.md)).
 
 A quick introduction to the mzTab format is the **20 minute guide to mzTab** ([PDF](https://github.com/PSI-MS/mzTab/specification_document/20minute_guide_mzTab.pdf), [docx](https://github.com/PSI-MS/mzTab/specification_document/20minute_guide_mzTab.docx)).
 
@@ -21,7 +21,6 @@ A quick introduction to the mzTab format is the **20 minute guide to mzTab** ([P
 The main principle behind the design of the [**jmzTab**](https://github.com/PRIDE-Utilities/jmztab) core model is to provide an independent light-weight architecture for simplifying the integration of the library in different proteomics/metabolomics software applications. Users can integrate the model into their applications, without the need any other third-party packages. Especially, when users want to recode the model by using other programming languages, and migrates [**jmzTab**](https://github.com/PRIDE-Utilities/jmztab) API into other heterogeneous system.
 
 We provide a [tutorial](jmzTab-Introduction.md) document and a couple of demos to help you to create [metadata](jmzTab-Metadata.md) and [fill data](jmzTab-Columns.md) by calling [**jmzTab**](https://github.com/PRIDE-Utilities/jmztab) API.
-## jmzTab
 
 When you use jmzTab library, please cite the following publication:
 
