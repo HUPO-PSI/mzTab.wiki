@@ -1,7 +1,5 @@
 This Wiki holds information about the mzTab format as well as associated projects and tools that make the use of mzTab easier - for developers as well as end-users.
 
-![images/jmztab-uml.png](images/jmztab-uml.png)
-
 ## Introduction
 
 mzTab is a standard format developed by the Proteomics Standards Initiative (PSI). mzTab is a flexible tab-delimited file that can capture identification and quantification results coming from mass spectrometry (MS)-based proteomics and metabolomics approaches. We here present an open-source Java Application Programming Interface (API) for mzTab called [**jmzTab**](https://github.com/PRIDE-Utilities/jmztab).
