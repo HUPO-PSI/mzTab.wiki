@@ -25,15 +25,19 @@ smh.addDefaultStableColumns();
 smh.addSearchEngineScoreOptionalColumn(PSMColumn.SEARCH_ENGINE_SCORE, 1, null);
 ```
 ---
+
 **mzTab Specification Document 1.0.0 - final version (20. June 2014)**
   * Final version 1.0.0 of the mzTab file format
+
 ---
+
 **jmzTab version 3.0.0 - (1. August 2014)**
   * update version of the library to the Specification Document 1.0 RC 5 - (30. June 2014)
   * new modular version of the jmzTab library. This version allows a easier integration in other projects because minimizes the number dependencies per module.
   * first version of mzIdentML converter
   * general refinements and bug fixing
   * update mzTab examples
+
 ---
 **mzTab Specification Document 1.0 RC 5 - (11. December 2013)**
   * A completely updated version of the mzTab format specification
