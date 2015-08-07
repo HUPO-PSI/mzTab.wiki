@@ -12,7 +12,7 @@ mzTab is a tab-delimited text file format to report proteomics results. The **fo
 > [mzTab\_format\_specification.docx](https://github.com/PSI-MS/mzTab/specification_document/mzTab_format_specification.docx) <br />
 > [mzTab format specification.pdf](https://github.com/PSI-MS/mzTab/specification_document/mzTab_format_specification.pdf)
 
-mzTab **example files** can also be found in the repository (see [Example files](ExampleFiles.md)).
+mzTab **example files** can also be found in the repository (see [Example files](ExampleFiles)).
 
 A quick introduction to the mzTab format is the **20 minute guide to mzTab** ([PDF](https://github.com/PSI-MS/mzTab/specification_document/20minute_guide_mzTab.pdf), [docx](https://github.com/PSI-MS/mzTab/specification_document/20minute_guide_mzTab.docx)).
 
