@@ -1,3 +1,3 @@
   * [Home](Home)
-  * [Release Notes](ReleaseNotes)
-  * [Examples](mzTab Examples)
+  * [Release Notes](Release Notes)
+  * [Examples](Examples)
