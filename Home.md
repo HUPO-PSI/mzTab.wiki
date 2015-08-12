@@ -9,12 +9,13 @@ The software allows easy and efficient processing of mzTab files, providing read
 ## mzTab Format File
 
 mzTab is a tab-delimited text file format to report proteomics results. The **format specification version 1.0.0** can be found in the mzTab repository:
-> [mzTab\_format\_specification.docx](https://github.com/HUPO-PSI/mzTab/tree/master/specification_document/mzTab_format_specification.docx) <br />
-> [mzTab format specification.pdf](https://github.com/HUPO-PSI/mzTab/tree/master/specification_document/mzTab_format_specification.pdf)
+> [mzTab\_format\_specification.docx](../tree/master/specification_document/mzTab_format_specification.docx)
+<br/>
+> [mzTab format specification.pdf](../tree/master/specification_document/mzTab_format_specification.pdf)
 
 mzTab **example files** can also be found in the repository (see [Example files](Examples)).
 
-A quick introduction to the mzTab format is the **20 minute guide to mzTab** ([PDF](https://github.com/HUPO-PSI/mzTab/tree/master/specification_document/20minute_guide_mzTab.pdf), [docx](https://github.com/HUPO-PSI/mzTab/tree/master/specification_document/20minute_guide_mzTab.docx)).
+A quick introduction to the mzTab format is the **20 minute guide to mzTab** ([PDF](../tree/master/specification_document/20minute_guide_mzTab.pdf), [docx](../tree/master/specification_document/20minute_guide_mzTab.docx)).
 
 ## jmzTab API
 
