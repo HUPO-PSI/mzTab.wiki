@@ -1,4 +1,5 @@
 # mzTab 2.0 Example files
+| | |
 | --- | --- |
 | **Name**: | MTBLS263 example: Summary, Features, Evidence|
 | **Description**: |  |
@@ -26,6 +27,7 @@
 |           |                         
 
 # mzTab 1.0 Example files
+| | |
 | --- | --- |
 | **Name**: | SILAC example: Summary Quantification report |
 | **Description**: | (hand crafted) Report of a minimal "Summary Quantification report" SILAC experiment, quantification on 2 study variables (control/treatment) reported. |
