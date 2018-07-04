@@ -2,7 +2,7 @@
 | | |
 | --- | --- |
 | **Name**: | MTBLS263 example: Summary, Features, Evidence|
-| **Description**: |  |
+| **Description**: | Output generated with Progenesis QI |
 | **Link**: | [MTBLS263.mztab](../tree/master/examples/2_0-Metabolomics_Draft/MTBLS263.mzTab)|
 |           |                                              |
 | **Name**: | LDA2 StandardMix (-) lipid position example: Summary, Features, Evidence|
