@@ -1,4 +1,5 @@
 # mzTab 2.0 Example files
+| --- | --- |
 | **Name**: | MTBLS263 example: Summary, Features, Evidence|
 | **Description**: |  |
 | **Link**: | [MTBLS263.mztab](../tree/master/examples/2_0-Metabolomics_Draft/MTBLS263.mzTab)|
@@ -25,7 +26,7 @@
 |           |                         
 
 # mzTab 1.0 Example files
-
+| --- | --- |
 | **Name**: | SILAC example: Summary Quantification report |
 | **Description**: | (hand crafted) Report of a minimal "Summary Quantification report" SILAC experiment, quantification on 2 study variables (control/treatment) reported. |
 | **Link**: | [SILAC\_SQ.mzTab](../tree/master/examples/1_0-Proteomics-Release/SILAC_SQ.mzTab)|
