@@ -1,3 +1,9 @@
+**Release notes for jmzTab-m - (August 30th, 2018)**
+The release notes for the mzTab-M 2.0 related reference implementation can be found here:
+https://github.com/nilshoffmann/jmzTab-m/releases
+
+---
+
 **jmzTab version 3.0.2 - (12. Febreruary 2015)**
   * general refinements and bug fixing
   * removes from the mzTabCLI the need to separate the input and output directory from the file
