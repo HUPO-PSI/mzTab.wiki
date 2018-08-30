@@ -1,4 +1,5 @@
-**Release notes for jmzTab-m - (August 30th, 2018)**
+**Release notes for jmzTab-m**
+
 The release notes for the mzTab-M 2.0 related reference implementation can be found here:
 https://github.com/nilshoffmann/jmzTab-m/releases
 
