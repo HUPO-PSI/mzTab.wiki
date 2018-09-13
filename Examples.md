@@ -3,7 +3,7 @@
 | --- | --- |
 | **Name**: | MTBLS263 example: Summary, Features, Evidence|
 | **Description**: | Output inspired by Progenesis QI |
-| **Link**: | [MTBLS263.mztab](../tree/master/examples/2_0-Metabolomics_Draft/MTBLS263.mzTab)|
+| **Link**: | [MTBLS263.mztab](../tree/master/examples/2_0-Metabolomics_Draft/MTBLS263.mztab)|
 |           |                                              |
 | **Name**: | GCxGC-MS example: Summary, Features, Evidence|
 | **Description**: | Basic proof-of concept for derivatized metabolites. |
@@ -11,19 +11,19 @@
 |           |                                              |
 | **Name**: | LDA2 StandardMix (-) lipid position example: Summary, Features, Evidence|
 | **Description**: | Standard lipid mix, negative mode, lipid position level |
-| **Link**: | [StandardMix_negative_exportPositionLevel.mztab.txt](../tree/master/examples/2_0-Metabolomics_Draft/StandardMix_negative_exportPositionLevel.mztab.txt)|
+| **Link**: | [StandardMix_negative_exportPositionLevel.mzTab](../tree/master/examples/2_0-Metabolomics_Draft/StandardMix_negative_exportPositionLevel.mzTab)|
 |           |                                              |
 | **Name**: | LDA2 StandardMix (+) lipid position example: Summary, Features, Evidence|
 | **Description**: | Standard lipid mix, positive mode, lipid position level |
-| **Link**: | [StandardMix_positive_exportPositionLevel.mztab.txt](../tree/master/examples/2_0-Metabolomics_Draft/StandardMix_positive_exportPositionLevel.mztab.txt)|
+| **Link**: | [StandardMix_positive_exportPositionLevel.mzTab](../tree/master/examples/2_0-Metabolomics_Draft/StandardMix_positive_exportPositionLevel.mzTab)|
 |           |                                              |
 | **Name**: | LDA2 StandardMix (-) lipid species example: Summary, Features, Evidence|
 | **Description**: | Standard lipid mix, negative mode, lipid position level |
-| **Link**: | [StandardMix_negative_exportSpeciesLevel.mztab.txt](../tree/master/examples/2_0-Metabolomics_Draft/StandardMix_negative_exportSpeciesLevel.mztab.txt)|
+| **Link**: | [StandardMix_negative_exportSpeciesLevel.mzTab](../tree/master/examples/2_0-Metabolomics_Draft/StandardMix_negative_exportSpeciesLevel.mzTab)|
 |           |                                             
 | **Name**: | LDA2 StandardMix (+) lLipid species example: Summary, Features, Evidence|
 | **Description**: | Standard lipid mix, positive mode, lipid species level |
-| **Link**: | [StandardMix_positive_exportSpeciesLevel.mztab.txt](../tree/master/examples/2_0-Metabolomics_Draft/StandardMix_positive_exportSpeciesLevel.mztab.txt)|
+| **Link**: | [StandardMix_positive_exportSpeciesLevel.mzTab](../tree/master/examples/2_0-Metabolomics_Draft/StandardMix_positive_exportSpeciesLevel.mzTab)|
 |           |                         
 | **Name**: | Lipidomics manual example: Summary, Features, Evidence|
 | **Description**: | Ceramides, positive mode, lipid species / subspecies level |
