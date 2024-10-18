@@ -6,6 +6,23 @@ mzTab is a standard format developed by the Proteomics Standards Initiative (PSI
 
 The software allows easy and efficient processing of mzTab files, providing read and write capabilities, and is designed to be embedded in other software packages. The second key feature of the jmzTab model is its flexible framework to maintain the logical integrity between the metadata and the table-based sections in the files. As an example implementation, we also describe a Graphical User Interface (GUI)-based tool that can be used to validate and convert mzTab files from PRIDE XML and MzIdentML.
 
+## mzTab-M files as supplementary files
+
+- [Automated Annotation of Sphingolipids Including Accurate Identification of Hydroxylation Sites Using MS n Data - PubMed](https://pubmed.ncbi.nlm.nih.gov/33003696/)
+  - [The supplementary files](https://pubs.acs.org/doi/suppl/10.1021/acs.analchem.0c03016/suppl_file/ac0c03016_si_002.zip)
+
+## mzTab-M files in MetaboLights
+
+### mzTab version 2 data
+
+- [MTBLS2984](https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS2984/FILES/)
+
+### mzTab version 1 data
+
+- [MTBLS38](https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS38/FILES/)
+- [MTBSL362](https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBSL362/FILES/)
+- [MTBLS1108](https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1108/FILES/)
+
 ## mzTab Format File
 
 mzTab is a tab-delimited text file format to report proteomics results. The **format specification version 1.0.0** can be found in the mzTab repository:
