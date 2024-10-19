@@ -20,7 +20,7 @@ The software allows easy and efficient processing of mzTab files, providing read
 ### mzTab version 1 data
 
 - [MTBLS38](https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS38/FILES/)
-- [MTBSL362](https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBSL362/FILES/)
+- [MTBLS362](https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS362/FILES/)
 - [MTBLS1108](https://ftp.ebi.ac.uk/pub/databases/metabolights/studies/public/MTBLS1108/FILES/)
 
 ## mzTab Format File
